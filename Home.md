@@ -19,15 +19,23 @@ Ahora toca seleccionar el idioma del programa:
 
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura3.JPG)
 
-
+Le damos a Next:
 
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura4.JPG)
 
+Le damos a Next:
+
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura5.JPG)
+
+Esperamos a que se llene la barra y se acabe de instalar:
 
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura6.JPG)
 
+Le damos a "finish" una vez haya acabado la instalación:
+
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura7.JPG)
+
+Una vez acabada la Instalación saldrá la App de administración de XAMPP:
 
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura8.JPG)
 
