@@ -15,3 +15,7 @@ Ahora toca seleccionar la ruta de instalación:
 
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura2.JPG)
 
+Ahora toca seleccionar la ruta de instalación:
+
+![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura3.JPG)
+
