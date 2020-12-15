@@ -1,4 +1,4 @@
-### Instalación Wordpress en Local:
+### Instalación XAMPP:
 
 Para instalar el Wordpress en local primero hay que instalar otra app llamada XAMMP.
 Nos descargamos Xammp y la abrimos, saldrá el programa de instalación.
@@ -38,6 +38,8 @@ Le damos a "finish" una vez haya acabado la instalación:
 Una vez acabada la Instalación saldrá la App de administración de XAMPP:
 
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura8.JPG)
+
+### Instalación Wordpress en Local:
 
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura9.JPG)
 
