@@ -19,3 +19,16 @@ Ahora toca seleccionar el idioma del programa:
 
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura3.JPG)
 
+![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura4.JPG)
+
+![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura5.JPG)
+
+![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura6.JPG)
+
+![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura7.JPG)
+
+![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura8.JPG)
+
+![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura9.JPG)
+
+![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura10.JPG)
