@@ -50,3 +50,15 @@ Una vez acabada la Instalación saldrá la App de administración de XAMPP:
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/2.png)
 
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/3.png)
+
+### Glosario:
+
+**Front End:** El front end es directamente lo que el usuario ve de tu web cuando entra en www.tuweb.com
+
+**Back End :** El back end sería el panel de mandos de tu nave, desde donde controlas lo que quieres mostrar en tu web.
+
+**DataBase :** Conjunto de datos en una estructura coherente y accesibles de la página web, de modo que cualquiera de estos datos puede ser extraída del conjunto y actualizada, sin afectar ni la estructura del conjunto ni los otros datos.
+
+**Htdocs :** Es la carpeta que se crea cuando instalamos xampp en el directorio C:/xampp, es donde se guarde la información de nuestra web.
+
+**php :** Lenguaje de programación que utiliza WordPress.
