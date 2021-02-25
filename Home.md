@@ -44,3 +44,9 @@ Una vez acabada la Instalación saldrá la App de administración de XAMPP:
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura9.JPG)
 
 ![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/Captura10.JPG)
+
+![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/1.png)
+
+![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/2.png)
+
+![](https://github.com/NolePlay/UF3_A4_wordpress/blob/main/3.png)
