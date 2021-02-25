@@ -67,14 +67,18 @@ Una vez acabada la Instalación saldrá la App de administración de XAMPP:
 
 **Roles :** Son las cosas que puede hacer cada usuario según su función. WordPress tiene 5 roles con funciones diferentes.
 
-Super Admin: Quien cuenta con acceso a la característica de administración de la red de blogs completa. (Referencia: Crear una red -en inglés).
+**Super Admin:** Quien cuenta con acceso a la característica de administración de la red de blogs completa.
 
-Administrador: Quien tiene acceso a todas las características de administración de un sitio en particular.
+**Administrador:** Quien tiene acceso a todas las características de administración de un sitio en particular.
 
-Editor: Quien puede publicar y editar entradas, propias y de otros usuarios.
+**Editor:** Quien puede publicar y editar entradas, propias y de otros usuarios.
 
-Autor: Quien puede publicar y editar sus propias entradas.
+**Autor:** Quien puede publicar y editar sus propias entradas.
 
-Colaborador: Quien puede escribir y editar sus propias entradas pero no publicarlas.
+**Colaborador:** Quien puede escribir y editar sus propias entradas pero no publicarlas.
 
-Subscriptor: Quien solamente puede editar su perfil.
+**Subscriptor:** Quien solamente puede editar su perfil.
+
+**Web Server :** Es un servidor que guarda HTML.
+
+**Widget :** Un widget es una aplicación que de normal está abierta en el escritorio que te facilita su uso
