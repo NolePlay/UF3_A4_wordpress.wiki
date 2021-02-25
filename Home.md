@@ -62,3 +62,19 @@ Una vez acabada la Instalación saldrá la App de administración de XAMPP:
 **Htdocs :** Es la carpeta que se crea cuando instalamos xampp en el directorio C:/xampp, es donde se guarde la información de nuestra web.
 
 **php :** Lenguaje de programación que utiliza WordPress.
+
+**PhpMyAdmin :** Es una herramienta de administración. Aquí es donde crearemos las bases de datos de WordPress.
+
+**Roles :** Son las cosas que puede hacer cada usuario según su función. WordPress tiene 5 roles con funciones diferentes.
+
+Super Admin: Quien cuenta con acceso a la característica de administración de la red de blogs completa. (Referencia: Crear una red -en inglés).
+
+Administrador: Quien tiene acceso a todas las características de administración de un sitio en particular.
+
+Editor: Quien puede publicar y editar entradas, propias y de otros usuarios.
+
+Autor: Quien puede publicar y editar sus propias entradas.
+
+Colaborador: Quien puede escribir y editar sus propias entradas pero no publicarlas.
+
+Subscriptor: Quien solamente puede editar su perfil.
