@@ -91,5 +91,7 @@ Para Instalar el Wordpress en local primero hay que descargarlo, lo podemos hace
 ### Requisitos:
 
 PHP versión 7.4 o superior.
+
 MySQL versión 5.6 o superior O MariaDB versión 10.1 o superior.
+
 Windows 7, 8.1, 10
