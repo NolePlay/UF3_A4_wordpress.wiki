@@ -87,3 +87,9 @@ Para Instalar el Wordpress en local primero hay que descargarlo, lo podemos hace
 **Web Server :** Es un servidor que guarda HTML.
 
 **Widget :** Un widget es una aplicación que de normal está abierta en el escritorio que te facilita su uso
+
+### Requisitos:
+
+PHP versión 7.4 o superior.
+MySQL versión 5.6 o superior O MariaDB versión 10.1 o superior.
+Windows 7, 8.1, 10
